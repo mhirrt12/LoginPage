@@ -1,0 +1,148 @@
+/* General page setup */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;        /* ✅ allows scrolling if form is long */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;  /* ✅ start from top instead of center */
+  margin: 0;
+  padding: 40px 0;          /* ✅ add space top and bottom */
+}
+
+/* Glass-style container */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 40px 35px;
+  border-radius: 20px;
+  width: 370px;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1s ease;
+}
+
+/* Title style */
+h2 {
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+/* Label style */
+label {
+  display: block;
+  text-align: left;
+  margin: 12px 0 5px;
+  font-weight: 500;
+}
+
+/* Inputs, select, textarea */
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Focus effect */
+input:focus, select:focus, textarea:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+  transition: 0.3s;
+}
+
+/* Radio buttons */
+.radio-group {
+  text-align: left;
+  margin: 8px 0 15px;
+}
+
+.radio-group label {
+  margin-right: 15px;
+  font-weight: normal;
+  font-size: 14px;
+}
+
+/* File input */
+input[type="file"] {
+  background: none;
+  color: #fff;
+}
+
+/* Checkbox link */
+label a {
+  color: #ffd369;
+  text-decoration: none;
+}
+label a:hover {
+  text-decoration: underline;
+}
+
+/* Submit button */
+button {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 15px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: scale(1.05);
+}
+
+/* Link text under the button */
+.link-text {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.link-text a {
+  color: #ffd369;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-text a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive for mobile */
+@media (max-width: 480px) {
+  .container {
+    width: 85%;
+    padding: 30px 20px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+}
+span{
+    color:#ffd369
+}

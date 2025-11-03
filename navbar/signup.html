@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Registration Form</h2>
+    <form action="#" method="post" enctype="multipart/form-data">
+      
+      <label>Full Name</label>
+      <input type="text" name="fullname" placeholder="Enter your full name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" placeholder="Enter your email" required>
+
+      <label>Password</label>
+      <input type="password" name="password" placeholder="Create a password" required>
+
+      <label>Phone Number</label>
+      <input type="tel" name="phone" placeholder="e.g. +251912345678" pattern="[+0-9]{10,15}" required>
+
+      <label>Date of Birth</label>
+      <input type="date" name="dob" required>
+
+      <label>Gender</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female" required> Female</label>
+      </div>
+
+      <label>Choose Your Country</label>
+      <select name="country" required>
+        <option value="">--Select Country--</option>
+        <option value="ethiopia">Ethiopia</option>
+        <option value="kenya">Kenya</option>
+        <option value="nigeria">Nigeria</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+      </select>
+
+      <label>Upload Profile Photo</label>
+      <input type="file" name="photo" accept="image/*">
+
+      <label>About You</label>
+      <textarea name="about" rows="3" placeholder="Write something about yourself..."></textarea>
+
+      <label>
+        <input type="checkbox" name="terms" required>
+        I agree to the <a href="#">Terms & Conditions</a>
+      </label>
+
+      <button type="submit">Register</button>
+
+      <p class="link-text">Already have an account? <a href="login.html">Login here</a></p>
+    </form>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
